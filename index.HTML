@@ -1,0 +1,65 @@
+<html>
+
+<head>
+
+<title>Event</title>
+
+<style>
+
+body.dark{
+
+color:white;
+
+background: black;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>
+
+Basement
+
+</h1>
+
+<p id="story">I wanted to find my friend and he was hiding in the basement</p>
+
+<button onclick="goDark()">Get in the mood</button>
+
+<div class="textEntry">Type your name, if you dare:<input type="text" id="name"></div>
+
+<button onclick="typeandscream()">Please dont click me</button>
+
+<button onclick="finishstory()">Tell me what happened</button>
+
+<script>
+
+function goDark(){
+
+document.body.className="dark";
+
+}
+
+function typeandscream(){
+
+var personname=document.getElementById("name").value;
+
+alert("I told you not to do that "+personname);
+
+}
+
+function finishstory(){
+
+document.getElementById("story").innerHTML = "As I entered the basement, the lights flickered and I heard a chilling laugh. Suddenly, my friend jumped out from the shadows, revealing he was a ghost all along!";
+
+}
+
+</script>
+
+</body>
+
+</html>
